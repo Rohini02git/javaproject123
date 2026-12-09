@@ -6,7 +6,7 @@ public class Sum {
 		// TODO Auto-generated method stub
         int a=1;
         int b=2;
-        int c=a+b;
+        int c=a+b+2b;
         
         System.out.println("SUM:"+(a+b));
        		 
